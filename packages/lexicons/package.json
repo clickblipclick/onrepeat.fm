@@ -12,6 +12,6 @@
     "@atproto/lexicon": "^0.7.16"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
