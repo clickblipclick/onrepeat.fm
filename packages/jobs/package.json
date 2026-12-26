@@ -12,9 +12,9 @@
     "@onrepeat/core": "workspace:*",
     "@onrepeat/db": "workspace:*",
     "@onrepeat/lexicons": "workspace:*",
-    "pg-boss": "^12.38.0"
+    "pg-boss": "^12.43.0"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

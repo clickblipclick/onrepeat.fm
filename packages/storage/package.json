@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@onrepeat/core": "workspace:*",
-    "@aws-sdk/client-s3": "^3.1152.0"
+    "@aws-sdk/client-s3": "^3.1196.0"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
